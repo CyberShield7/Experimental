@@ -1,2 +1,0 @@
-# Experimental
-My coding world.
